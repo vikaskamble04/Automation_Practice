@@ -5,6 +5,7 @@
     <classes>
   
       <class name="com.qkart.RegisterTest"/>
+      <class name="com.qkart.LoginTest"/>
       
     </classes>
   </test> <!-- Test -->

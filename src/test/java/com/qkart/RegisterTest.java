@@ -8,13 +8,14 @@ import org.openqa.selenium.WebElement;
 import org.testng.annotations.Test;
 
 public class RegisterTest extends BaseTest {
+	public static String username;
 	@Test
 	public void register() throws Exception {
 		//driverInitialization();
 		driver.get(prop.getProperty("url"));
 		Random random = new Random();
         int ra = random.nextInt(100);
-		String username="Test"+ra;
+		 username="Test"+ra;
 		WebElement usernameFeild=driver.findElement(By.id("username"));
 		usernameFeild.sendKeys(username);
 		WebElement passwordFeild=driver.findElement(By.id("password"));
